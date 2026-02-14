@@ -104,7 +104,7 @@ function showSignature() {
     dedication.appendChild(signature);
   }
   let firma = getURLParam('firma');
-  signature.textContent = firma ? decodeURIComponent(firma) : "Con amor, Rodrigo.rdz ❤️";
+  signature.textContent = firma ? decodeURIComponent(firma) : "Con amor, Rodrigo ❤️";
   signature.classList.add('visible');
 }
 
